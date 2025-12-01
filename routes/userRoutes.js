@@ -6,7 +6,7 @@ const route = express.Router();
 //routes
 route.get("/",getUsers);
 route.post("/", createUser);
-route.put("/:id", updateUser);
-route.delete("/:id", deleteUser);
+route.put("/:crud_id", updateUser);
+route.delete("/:crud_id", deleteUser);
 
 export default route;
